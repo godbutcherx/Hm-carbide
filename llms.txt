@@ -23,7 +23,7 @@ We supply solid tungsten carbide rods used as raw material for manufacturing pre
 - Length: 330 mm
 - Diameter tolerance: h6
 - Grades: HM12F (WC 88%, Co 12%, 0.4 µm) and HM10S (WC 90%, Co 10%, 0.6 µm)
-- Hardness: 91.8–92.5 HRA
+- Hardness: 92.1–92.5 HRA
 - Density: 14.25–14.4 g/cm³
 - TRS: >3432 N/mm²
 - Use case: Raw material for solid carbide cutting tools
@@ -50,7 +50,7 @@ We supply solid tungsten carbide rods used as raw material for manufacturing pre
 | Grade   | WC % | Co % | Grain Size (µm) | Density (g/cm³) | Hardness (HRA) | TRS (N/mm²) |
 |---------|------|------|-----------------|-----------------|----------------|-------------|
 | HM12F | 88   | 12   | 0.4             | 14.25 ± 0.1     | 92.5 ± 0.5     | >3432       |
-| HM10S | 90   | 10   | 0.6             | 14.4 ± 0.1      | 91.8 ± 0.5     | >3432       |
+| HM10S | 90   | 10   | 0.6             | 14.4 ± 0.15      | 92.1 ± 0.5     | >3432       |
 
 ## Why Choose HM Carbide
 - Swiss-based company, family-owned
@@ -76,7 +76,7 @@ We supply solid tungsten carbide rods used as raw material for manufacturing pre
 Carbide rods (Hartmetallstäbe) are the primary raw material for manufacturing solid carbide cutting tools. They are ground and shaped into drills, end mills, reamers, and other precision tools used in CNC machining.
 
 **What grades does HM Carbide offer?**
-We stock two grades: HM12F (88% WC, 12% Co, ultrafine 0.4 µm grain, 92.5 HRA), harder and more wear-resistant thanks to its ultrafine grain, and HM10S (90% WC, 10% Co, fine 0.6 µm grain, 91.8 HRA), tougher, more fracture-resistant and our best-selling grade.
+We stock two grades: HM12F (88% WC, 12% Co, ultrafine 0.4 µm grain, 92.5 HRA), harder and more wear-resistant thanks to its ultrafine grain, and HM10S (90% WC, 10% Co, fine 0.6 µm grain, 92.1 HRA), tougher, more fracture-resistant and our best-selling grade.
 
 **Does HM Carbide ship internationally?**
 Yes. HM Carbide Swiss GmbH ships worldwide from Switzerland.
