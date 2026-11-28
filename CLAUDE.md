@@ -14,9 +14,9 @@ Yanıt tarzı: selamlama/önsöz yok, doğrudan cevap, iş bitince dur.
 - "Aile şirketi" ifadesi ana sayfada yok (yalnızca Hakkımızda'da).
 - Türkçede büyük harf İ ile (CARBİDE, SWİSS). Sertifika mührü her dilde sayfa diline göre büyük harf.
 - Teknik veriler (uydurma yok, yeni değer gerekirse kullanıcıya sor):
-  - HM 12Co: 88 % WC, 12 % Co, 0,4 µm, 14,25 ± 0,1 g/cm³, 92,5 ± 0,5 HRA, TRS >3432 N/mm²
-  - HM 10Co: 90 % WC, 10 % Co, 0,8 µm, 14,4 ± 0,1 g/cm³, 91,8 ± 0,5 HRA, TRS >3432 N/mm²
-  - Tane sınıfları: HM12F 0,4 µm (ultra ince), HM10S 0,6 µm (ince, en çok satan), HM10F 0,8 µm (orta)
+  - Yalnızca iki kalite var (kullanıcı 2026-11-28 teyit etti; eski adlar HM 12Co / HM 10Co, HM10F/H10F kaldırıldı):
+  - HM12F: 88 % WC, 12 % Co, 0,4 µm (ultra ince), 14,25 ± 0,1 g/cm³, 92,5 ± 0,5 HRA, TRS >3432 N/mm²
+  - HM10S: 90 % WC, 10 % Co, 0,6 µm (ince, en çok satan), 14,4 ± 0,1 g/cm³, 91,8 ± 0,5 HRA, TRS >3432 N/mm²
   - Tolerans h6. Vollhartmetall ø 1–30 mm (1 mm adım) + ø 32, 330 mm. Kühlkanal ø 4–25 mm, kanal ø 0,5–2,0 mm.
   - Kesilmiş: 3×40, 4×50, 5×50, 6×50, 6×57, 8×63, 10×70, 10×72, 12×75, 12×83, 16×92, 16×93, 20×104; özel boy talebe göre üretilir.
 - Logolar dışarıda tasarlanıyor; şimdiki yazı logosu (layout.js `LOGO_VARIANT='a'`) geçici.
@@ -26,7 +26,7 @@ Yanıt tarzı: selamlama/önsöz yok, doğrudan cevap, iş bitince dur.
 - Her değişiklik **üç dilde birden** (DE/EN/TR).
 - SEO/GEO kurulumunu bozma: JSON-LD, hreflang, sitemap, llms.txt, FAQ.
 - Değiştirdikten sonra derle ve tarayıcıda (Playwright) masaüstü + mobil kontrol et: konsol hatası, 404, yatay taşma.
-- CSS/JS değişince HTML'deki `?v=YYYYMMDD` sürümünü artır (şu an 20261128).
+- CSS/JS değişince HTML'deki `?v=YYYYMMDD` sürümünü artır (şu an 20261129).
 
 ## Mimari
 Statik site, GitHub Pages (repo `godbutcherx/Hm-carbide`, CNAME www.hmcarbide.ch). Derleyici yok; Python ile önceden üretilmiş çok dilli sayfalar.

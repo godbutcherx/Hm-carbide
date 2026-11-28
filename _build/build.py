@@ -32,9 +32,9 @@ META = {
           'İsviçre kalitesinde karbür çubuklar: ISO 9001:2015 sertifikalı tesisten tam karbür, soğutma kanallı ve kesilmiş çubuklar, dünya geneline teslimat.')},
  'products.html': {
    'en': ('Carbide Rods & Technical Data | HM Carbide Swiss GmbH',
-          'Solid carbide rods ø 1–32 mm, coolant-channel rods ø 4–25 mm and cut-to-length rods, tolerance h6, grades HM 12Co and HM 10Co. Request a quote.'),
+          'Solid carbide rods ø 1–32 mm, coolant-channel rods ø 4–25 mm and cut-to-length rods, tolerance h6, grades HM12F and HM10S. Request a quote.'),
    'tr': ('Karbür Çubuklar ve Teknik Veriler | HM Carbide Swiss GmbH',
-          'Tam karbür çubuk ø 1–32 mm, soğutma kanallı çubuk ø 4–25 mm ve kesilmiş çubuklar, h6 tolerans, HM 12Co ve HM 10Co kaliteleri. Teklif isteyin.')},
+          'Tam karbür çubuk ø 1–32 mm, soğutma kanallı çubuk ø 4–25 mm ve kesilmiş çubuklar, h6 tolerans, HM12F ve HM10S kaliteleri. Teklif isteyin.')},
  'hartmetall-ratgeber.html': {
    'en': ('Carbide Grades: Grain Size, Cobalt, Tolerance h6 | HM Carbide',
           'Guide to carbide rods: how grain size and cobalt content set hardness and toughness, which grade suits which tool and what tolerance h6 means.'),

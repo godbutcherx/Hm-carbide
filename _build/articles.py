@@ -6,7 +6,7 @@ import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(os.path.dirname(HERE), '_src')
 BASE = 'https://www.hmcarbide.ch'
-V = '20261128'
+V = '20261129'
 DATE = '2026-11-15'
 
 GA = """    <!-- Google tag (gtag.js) + Consent Mode v2: Cookies erst nach Einwilligung -->
@@ -47,10 +47,9 @@ ART['mikrowerkzeuge-ultrafeinkorn.html'] = {
             <p>Ultrafeinkorn mit 0,4 µm Korngröße erlaubt deshalb schärfere, gleichmäßigere Schneiden und kleinere Schneidkantenradien. Gleichzeitig ist es härter und verschleißfester als gröbere Sorten, was bei kleinen Werkzeugen mit wenig Material an der Schneide die Standzeit verlängert.</p>
 
             <h2 id="sorte">Welche Sorte?</h2>
-            <p>Für Mikrowerkzeuge empfehlen wir unsere Ultrafeinkorn-Sorten:</p>
+            <p>Für Mikrowerkzeuge empfehlen wir unsere Ultrafeinkorn-Sorte:</p>
             <ul>
-                <li><strong>HM 12Co:</strong> 88 % WC, 12 % Co, Korngröße 0,4 µm, Härte 92,5 ± 0,5 HRA, Biegefestigkeit &gt;3432 N/mm².</li>
-                <li><strong>HM12F:</strong> Ultrafeinkorn, 0,4 µm.</li>
+                <li><strong>HM12F:</strong> 88 % WC, 12 % Co, Ultrafeinkorn 0,4 µm, Härte 92,5 ± 0,5 HRA, Biegefestigkeit &gt;3432 N/mm².</li>
             </ul>
             <p>Der Kobaltanteil von 12 % gibt dem feinen Gefüge die nötige Zähigkeit. Das ist bei Mikrowerkzeugen wichtig, weil der kleine Querschnitt Biegebelastungen und Vibrationen kaum abfedert. Die vollständigen Kennwerte finden Sie im <a href="hartmetall-ratgeber.html#sorten">Sorten-Ratgeber</a>.</p>
 
@@ -83,10 +82,9 @@ ART['mikrowerkzeuge-ultrafeinkorn.html'] = {
             <p>Ultrafine grain with a grain size of 0.4 µm therefore allows sharper, more uniform edges and smaller edge radii. It is also harder and more wear-resistant than coarser grades, which extends tool life on small tools with little material at the edge.</p>
 
             <h2 id="sorte">Which grade?</h2>
-            <p>For micro tools we recommend our ultrafine grades:</p>
+            <p>For micro tools we recommend our ultrafine grade:</p>
             <ul>
-                <li><strong>HM 12Co:</strong> 88% WC, 12% Co, grain size 0.4 µm, hardness 92.5 ± 0.5 HRA, transverse rupture strength &gt;3432 N/mm².</li>
-                <li><strong>HM12F:</strong> ultrafine grain, 0.4 µm.</li>
+                <li><strong>HM12F:</strong> 88% WC, 12% Co, ultrafine grain 0.4 µm, hardness 92.5 ± 0.5 HRA, transverse rupture strength &gt;3432 N/mm².</li>
             </ul>
             <p>The 12% cobalt content gives the fine structure the toughness it needs. That matters for micro tools, because the small cross-section can hardly absorb bending loads and vibration. Full data is in the <a href="hartmetall-ratgeber.html#sorten">grade guide</a>.</p>
 
@@ -119,10 +117,9 @@ ART['mikrowerkzeuge-ultrafeinkorn.html'] = {
             <p>0,4 µm tane boyutundaki ultra ince tane bu yüzden daha keskin, daha düzgün ağızlar ve daha küçük ağız radyusları sağlar. Aynı zamanda daha iri kalitelerden daha sert ve aşınmaya daha dayanıklıdır; ağızda az malzeme bulunan küçük takımlarda bu, takım ömrünü uzatır.</p>
 
             <h2 id="sorte">Hangi kalite?</h2>
-            <p>Mikro takımlar için ultra ince taneli kalitelerimizi öneriyoruz:</p>
+            <p>Mikro takımlar için ultra ince taneli kalitemizi öneriyoruz:</p>
             <ul>
-                <li><strong>HM 12Co:</strong> %88 WC, %12 Co, tane boyutu 0,4 µm, sertlik 92,5 ± 0,5 HRA, eğilme dayanımı &gt;3432 N/mm².</li>
-                <li><strong>HM12F:</strong> ultra ince tane, 0,4 µm.</li>
+                <li><strong>HM12F:</strong> %88 WC, %12 Co, ultra ince tane 0,4 µm, sertlik 92,5 ± 0,5 HRA, eğilme dayanımı &gt;3432 N/mm².</li>
             </ul>
             <p>%12 kobalt oranı, ince yapıya ihtiyaç duyduğu tokluğu verir. Bu, mikro takımlarda önemlidir; çünkü küçük kesit eğilme yüklerini ve titreşimi neredeyse hiç sönümleyemez. Tüm değerler <a href="hartmetall-ratgeber.html#sorten">kalite rehberinde</a>.</p>
 

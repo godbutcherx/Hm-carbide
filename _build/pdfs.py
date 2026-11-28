@@ -6,7 +6,7 @@ HERE=os.path.dirname(os.path.abspath(__file__))
 OUT=os.path.join(os.path.dirname(HERE),'downloads')
 DS=os.path.join(HERE,'datasheets')
 DOCS={
- 'p1':('hartmetallstab-vollhartmetall-datenblatt.pdf','Datenblatt Vollhartmetallstab ø 1–32 mm, h6 | Solid carbide rod data sheet','Vollhartmetallstab, Hartmetallstab, Solid carbide rod, Wolframkarbid, HM 12Co, HM 10Co, h6, 330 mm'),
+ 'p1':('hartmetallstab-vollhartmetall-datenblatt.pdf','Datenblatt Vollhartmetallstab ø 1–32 mm, h6 | Solid carbide rod data sheet','Vollhartmetallstab, Hartmetallstab, Solid carbide rod, Wolframkarbid, HM12F, HM10S, h6, 330 mm'),
  'p2':('hartmetallstab-kuehlkanal-datenblatt.pdf','Datenblatt Hartmetallstab mit Kühlkanal ø 4–25 mm | Carbide rod with coolant channels data sheet','Hartmetallstab Kühlkanal, coolant channel carbide rod, Wolframkarbid, h6, 330 mm'),
  'p3':('hartmetallstab-gekuerzt-datenblatt.pdf','Datenblatt gekürzter Hartmetallstab 3×40 – 20×104 mm | Cut-to-length carbide rod data sheet','gekürzter Hartmetallstab, cut-to-length carbide rod, Hartmetall Rohling, h6, Sonderlängen'),
 }
