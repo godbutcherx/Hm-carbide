@@ -47,10 +47,10 @@ We supply solid tungsten carbide rods used as raw material for manufacturing pre
 
 ## Technical Grades
 
-| Grade   | WC % | Co % | Grain Size (µm) | Density (g/cm³) | Hardness (HRA) | TRS (N/mm²) |
-|---------|------|------|-----------------|-----------------|----------------|-------------|
-| HM12F | 88   | 12   | 0.4             | 14.3 ± 0.1     | 92.5 ± 0.5     | >3432       |
-| HM10S | 90   | 10   | 0.6             | 14.4 ± 0.15      | 92.1 ± 0.5     | >3432       |
+| Grade | WC % | Co % | Grain Size (µm) | Density (g/cm³) | Hardness (HRA) | Fracture toughness KIC (MPa·√m) | TRS (N/mm²) |
+|-------|------|------|-----------------|-----------------|----------------|---------------------------------|-------------|
+| HM12F | 88   | 12   | 0.4             | 14.3 ± 0.1      | 92.5 ± 0.5     | 9.4                             | >3432       |
+| HM10S | 90   | 10   | 0.6             | 14.4 ± 0.15     | 92.1 ± 0.5     | 9.9                             | >3432       |
 
 ## Why Choose HM Carbide
 - Swiss-based company, family-owned
