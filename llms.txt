@@ -24,7 +24,7 @@ We supply solid tungsten carbide rods used as raw material for manufacturing pre
 - Diameter tolerance: h6
 - Grades: HM12F (WC 88%, Co 12%, 0.4 µm) and HM10S (WC 90%, Co 10%, 0.6 µm)
 - Hardness: 92.1–92.5 HRA
-- Density: 14.25–14.4 g/cm³
+- Density: 14.3–14.4 g/cm³
 - TRS: >3432 N/mm²
 - Use case: Raw material for solid carbide cutting tools
 
@@ -49,7 +49,7 @@ We supply solid tungsten carbide rods used as raw material for manufacturing pre
 
 | Grade   | WC % | Co % | Grain Size (µm) | Density (g/cm³) | Hardness (HRA) | TRS (N/mm²) |
 |---------|------|------|-----------------|-----------------|----------------|-------------|
-| HM12F | 88   | 12   | 0.4             | 14.25 ± 0.1     | 92.5 ± 0.5     | >3432       |
+| HM12F | 88   | 12   | 0.4             | 14.3 ± 0.1     | 92.5 ± 0.5     | >3432       |
 | HM10S | 90   | 10   | 0.6             | 14.4 ± 0.15      | 92.1 ± 0.5     | >3432       |
 
 ## Why Choose HM Carbide
