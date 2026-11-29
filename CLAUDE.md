@@ -46,6 +46,7 @@ Statik site, GitHub Pages (repo `godbutcherx/Hm-carbide`, CNAME www.hmcarbide.ch
 - `_build/extract.js` → script.js'teki çevirileri Node ile okur (build.py kullanır).
 - Kökteki `*.html`, `en/`, `tr/`, `sitemap.xml`, `style.css`, `layout.js`, `script.js`, `llms.txt`, `robots.txt` **üretilmiş dosyalardır; elle düzenleme, `_src`'yi düzenleyip derle.**
 - Görseller (`images/`), PDF'ler (`downloads/`), favicon, `thumb.jpg`, `CNAME` yalnızca kökte durur.
+- Yazı tipleri (Barlow Condensed, Lato) `fonts/` altında sitede barındırılır, Google Fonts kullanılmaz. `style.css` başında @font-face + ölçüleri eşitlenmiş yedek fontlar var (CLS önlemi); başlık genişliklerinde `ch` değil `em` kullan.
 - Jekyll `_` ile başlayan klasörleri yayınlamaz; `_config.yml` CLAUDE.md'yi de hariç tutar.
 
 ### Derleme
