@@ -6,7 +6,7 @@ import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(os.path.dirname(HERE), '_src')
 BASE = 'https://www.hmcarbide.ch'
-V = '20261130'
+V = '20261201'
 DATE = '2026-11-15'
 
 GA = """    <!-- Google tag (gtag.js) + Consent Mode v2: Cookies erst nach Einwilligung -->
@@ -318,9 +318,8 @@ def head(title, desc, page, ogtype, ld):
     <meta property="og:image" content="{BASE}/thumb.jpg">
     <meta property="og:locale" content="de_CH">
     <link rel="stylesheet" href="style.css?v={V}">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/lato-400-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
     <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
